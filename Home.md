@@ -1,7 +1,7 @@
 Welcome to the retirement drawdown wiki!
 
-This will provide a base set of documentation for the app.
+This will provide a base set of documentation for the app. Each of the screens are defined on separate pages.
 
-Login
+[Login](https://github.com/preedman/retirementdrawdown/wiki/Login)
 
 
