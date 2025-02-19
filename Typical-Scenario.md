@@ -9,4 +9,5 @@ The parameters for this scenario are as follows.
 * Annual Rate of Return - 5%
 * Estimated Annual Inflation Rate - 3%
  
+<img width="860" alt="image" src="https://github.com/user-attachments/assets/fbe5fe89-412f-470b-83c8-c73ef32558c9" />
 
