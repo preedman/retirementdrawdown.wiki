@@ -9,7 +9,7 @@ The parameters for this scenario are as follows.
 * Annual Rate of Return - 5%
 * Estimated Annual Inflation Rate - 3%
 * The application will show that the retirement savings will last 23 years
-* Below is a snap shop of the calculations
+* Below is a snap shot of the calculations
  
 <img width="860" alt="image" src="https://github.com/user-attachments/assets/fbe5fe89-412f-470b-83c8-c73ef32558c9" />
 
