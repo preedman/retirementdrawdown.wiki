@@ -1,6 +1,6 @@
 This page provides information on a typical scenario that the application supports. 
 
-A retired person wants to determine the length of their retirement savings based on a forecasted annual withdrawal. The former person knows their starting balance and understands their rate of return and projected inflation rate.
+A retired person wants to determine the duration of their retirement savings based on a forecasted annual withdrawal. The former person knows their starting balance and understands their rate of return and projected inflation rate.
 
 The parameters for this scenario are as follows.
 
