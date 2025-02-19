@@ -8,4 +8,8 @@ This is a screenshot of the parameters screen.
 * The Annual Withdrawal field contains the expected **annual** $$ withdrawal. The inflation rate will adjust this value during the calculation process. The Annual Withdrawal must be between 500.0 and 1,000,000.0
 * The Annual Inflation Rate field contains the expected **annual** inflation rate. This value in this field must be between 1.00 and 20.00.
 
-All fields are mandatory.
+**All fields are mandatory.**
+
+The "Calculation" button will validate the screen fields and calculate the Retirement Drawdown scenario.
+
+The results will appear on the Main Page.
