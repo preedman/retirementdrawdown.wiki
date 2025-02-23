@@ -7,5 +7,6 @@ This will provide a base set of documentation for the app. Each of the screens a
 * [Main Screen](https://github.com/preedman/retirementdrawdown/wiki/Main-Screen)
 * [Parameters Screen](https://github.com/preedman/retirementdrawdown/wiki/Parameters-Screen)
 * [Typical Scenario](https://github.com/preedman/retirementdrawdown/wiki/Typical-Scenario)
+* [4% Rule](https://github.com/preedman/retirementdrawdown/wiki/4%25-Rule)
 
 
