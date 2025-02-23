@@ -12,6 +12,8 @@ The parameters for this scenario are as follows.
 * Below is a snapshot of the calculations
 * Example - Year 1
 * Annual Withdrawal = ($50,000 * 0.03 ( inflation )) + Annual Withdrawal - this equals $51,500 
+* Income = $900,000 * 0.05 ( Rate of Return ) - this equals $45,000
+
  
 <img width="860" alt="image" src="https://github.com/user-attachments/assets/fbe5fe89-412f-470b-83c8-c73ef32558c9" />
 
